@@ -18,7 +18,7 @@
 
 ## About Me
 
-I'm **Shodipo Micheal** (also known as **Entity**), a **Full-Stack Software Developer and AI Engineer** based in Nigeria with **4+ years** of experience turning ideas into usable software. I work across the full product stack—from UI/UX design and responsive frontends to backend APIs, cloud infrastructure, and applied AI workflows.
+I'm **Shodipo Micheal**, a **Full-Stack Software Developer and AI Engineer** based in Nigeria with **4+ years** of experience turning ideas into usable software. I work across the full product stack—from UI/UX design and responsive frontends to backend APIs, cloud infrastructure, and applied AI workflows.
 
 > **Core focus:** Full-stack web platforms · AI-native applications & agentic workflows · Developer tooling · Open-source engineering
 
