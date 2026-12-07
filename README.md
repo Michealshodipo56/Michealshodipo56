@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://michealshodipo.vercel.app/">
-  <img src="./assets/hero-banner.svg" alt="Shodipo Micheal — Full-Stack Software Developer & AI Engineer" width="100%" />
+  <img src="./assets/hero-banner.svg" alt="Shodipo Micheal — Software Developer | Applied AI Systems" width="100%" />
 </a>
 
 <br /><br />
@@ -18,7 +18,7 @@
 
 ## About Me
 
-I'm **Shodipo Micheal**, a **Full-Stack Software Developer and AI Engineer** based in Nigeria with **4+ years** of experience turning ideas into usable software. I work across the full product stack—from UI/UX design and responsive frontends to backend APIs, cloud infrastructure, and applied AI workflows.
+I'm **Shodipo Micheal**, a software developer and aspiring AI engineer based in Nigeria. My projects span backend APIs, responsive applications, cloud deployment, LLM integration and automated code evaluation. I am developing practical expertise in retrieval systems, machine learning and reproducible AI evaluation.
 
 > **Core focus:** Full-stack web platforms · AI-native applications & agentic workflows · Developer tooling · Open-source engineering
 
@@ -28,7 +28,20 @@ I'm **Shodipo Micheal**, a **Full-Stack Software Developer and AI Engineer** bas
 
 ---
 
-## Featured Pinned Projects
+## Applied AI engineering & experiments
+
+| Project | Technical evidence | Scope |
+| --- | --- | --- |
+| [Gauntlex](https://github.com/Michealshodipo56/Gauntlex) | Provider-agnostic LLM Guide and Auditor, isolated code execution, server-owned assessment tests | Application-level AI and deterministic grading |
+| [Gauntlex retrieval experiment](https://github.com/Michealshodipo56/Gauntlex/tree/main/experiments/retrieval) | Python, scikit-learn TF-IDF, cosine similarity, optional MiniLM encoder and generation | Local sparse baseline: Recall@1 and Recall@3 10/12; MRR 0.8333 |
+| [Forgerix](https://github.com/Michealshodipo56/forgerix) | Configurable AI providers, structured prompt and technical document generation | LLM application engineering; active development |
+| [Dripforge](https://github.com/Michealshodipo56/Dripforge) | Typed agent job state machine and validation policies | Agent foundation; autonomous execution and GitHub integration are planned |
+
+The retrieval result is from a small, hand-labelled development fixture of eight architecture summaries and twelve questions, not a held-out production benchmark. The dense embedding path and live generation are not yet verified.
+
+**Current learning focus:** dense embeddings, vector databases, RAG evaluation, supervised model training and MLOps. These are learning goals, not claims of production experience.
+
+## Featured Projects
 
 <table>
   <tr>
@@ -164,7 +177,7 @@ My path into software engineering started from foundational computing and visual
 | :--- | :--- | :--- |
 | **01 · Foundations** | **Lagos State Women Development Center (WDC)** | Started my tech journey learning basic computing fundamentals and progressing from **HTML** and **CSS** into **JavaScript**. |
 | **02 · Design Craft** | **UI/UX & Web Design** | Built a strong eye for visual hierarchy, layouts, and interactive design using **Figma** and **Lunacy**. |
-| **03 · Production Experience** | **Steco Productions** | Refined my engineering craft in real-world web delivery, turning design systems into responsive, production-ready applications. |
+| **03 · Production Experience** | **Steco Productions** | Completed industrial training in 2023. |
 | **04 · Formal Education** | **Yaba College of Technology (YabaTech)** | Computer Science education grounding my practical engineering in algorithms, software systems, and computing theory. |
 | **05 · Fellowship** | **Learn2Earn** | Hands-on, project-based engineering fellowship focused on systems thinking, problem-solving, and collaborative development. |
 
@@ -179,9 +192,9 @@ My path into software engineering started from foundational computing and visual
 | Project | Summary | Highlights |
 | :--- | :--- | :--- |
 | **[Web Tracker](https://github.com/Michealshodipo56/Web-Tracker)** | GitHub-connected workspace for tracking websites, milestones, and encrypted credentials. | AES-256-GCM encryption, GitHub imports, scheduled milestone sync |
-| **[Iris](https://github.com/Michealshodipo56/Iris)** | Android floating automation assistant for user-directed device workflows. | Kotlin, accessibility services, unit & emulator smoke testing |
+| **[Iris](https://github.com/Michealshodipo56/Iris-)** | Android floating automation assistant for user-directed device workflows. | Kotlin, accessibility services, unit & emulator smoke testing |
 | **[Viewport](https://github.com/Michealshodipo56/viewport)** | Mobile-first responsive website preview workspace across phone, tablet, and desktop. | Configurable dimensions, screenshot capture, Chromium smoke tests |
-| **[DripForge](https://github.com/Michealshodipo56/Dripforge)** | AI-powered workflow foundation for investigating GitHub issues to pull requests. | Agent architecture, validation, developer tooling |
+| **[DripForge](https://github.com/Michealshodipo56/Dripforge)** | Early-stage workflow foundation for investigating GitHub issues and preparing pull requests. | Agent architecture, validation, developer tooling |
 | **[Python Curriculum](https://github.com/Michealshodipo56/python-curriculum)** | Structured project-based Python track powering Gauntlex. | **409 challenges** across **23 sections** |
 
 </details>
